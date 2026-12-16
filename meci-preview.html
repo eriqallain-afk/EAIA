@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intelligence IA — ERP et Manufacturier — EA|IA</title>
+<meta name="description" content="Plateforme d'agents IA pour l'implantation ERP, l'audit d'infrastructure et la production de soumissions dans l'industrie manufacturière.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Intelligence IA — ERP et Manufacturier — EA|IA">
+<meta property="og:description" content="14 agents IA spécialisés : audit réseau, déploiement, lecture de plans, soumissions et commandes. L'IA prépare — l'humain valide.">
+<meta property="og:image" content="og-image-1280x480.png">
+<meta property="og:locale" content="fr_CA">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=JetBrains+Mono:wght@400;700&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--black:#000;--dark:#080808;--dark2:#0e0e0e;--dark3:#141414;--gold:#c8952a;--gold-light:#e4b84a;--silver:#b8bcc8;--silver-light:#d8dce8;--white:#fff;--muted:rgba(255,255,255,.54);--muted2:rgba(255,255,255,.25);--border:rgba(200,149,42,.2);--border2:rgba(255,255,255,.08);--ok:#79d28b;--warn:#f2be61;--max:1160px}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--black);color:var(--white);font-family:Outfit,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.65;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;background-image:linear-gradient(rgba(200,149,42,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(200,149,42,.04) 1px,transparent 1px);background-size:80px 80px;pointer-events:none;z-index:0}body:after{content:"";position:fixed;inset:0;background:radial-gradient(circle at 75% 18%,rgba(200,149,42,.09),transparent 32%),radial-gradient(circle at 12% 70%,rgba(200,149,42,.045),transparent 28%);pointer-events:none;z-index:0}a{color:inherit;text-decoration:none}nav,section,footer{position:relative;z-index:1}.wrap{width:min(calc(100% - 48px),var(--max));margin:0 auto}nav{display:flex;justify-content:space-between;align-items:center;gap:28px;padding:22px 64px;border-bottom:1px solid var(--border);background:rgba(0,0,0,.92);position:sticky;top:0;z-index:100;backdrop-filter:blur(24px)}.nav-brand{display:flex;flex-direction:column;gap:2px;min-width:0}.nav-logo-text{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:4px;line-height:1;white-space:nowrap}.nav-logo-text .ea{color:var(--gold)}.nav-logo-text .sep{color:rgba(200,149,42,.5);margin:0 2px}.nav-logo-text .ia{background:linear-gradient(155deg,#545C6B 0%,#A8B0BF 25%,#D8DCE8 48%,#E4E8F4 55%,#9EA6B5 75%,#545C6B 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.nav-tagline{font-family:'JetBrains Mono',monospace;font-size:7px;color:rgba(200,149,42,.55);letter-spacing:3px;text-transform:uppercase;white-space:nowrap}.nav-links{display:flex;gap:34px;list-style:none}.nav-links a{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase}.nav-links a:hover{color:var(--gold-light)}.nav-cta{border:1px solid var(--gold);color:var(--gold);padding:10px 28px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;white-space:nowrap;background:transparent}.nav-cta:hover{background:var(--gold);color:var(--black)}.nav-cta .msp-mobile-label{display:none}.hero{min-height:auto;display:flex;flex-direction:column;justify-content:flex-start;padding:64px 64px 56px;overflow:hidden;background:var(--black)}.orb{position:absolute;top:-22%;right:-8%;width:700px;height:700px;border-radius:50%;border:1px solid rgba(200,149,42,.08);pointer-events:none}.orb:before{content:"";position:absolute;inset:40px;border-radius:50%;border:1px solid rgba(200,149,42,.05)}.orb-glow{position:absolute;top:50%;right:3%;transform:translateY(-50%);width:520px;height:520px;background:radial-gradient(ellipse,rgba(200,149,42,.075) 0%,transparent 65%);pointer-events:none}.label,.s-label{display:flex;align-items:center;gap:16px;margin-bottom:34px}.label-line,.s-label-line{width:48px;height:1px;background:var(--gold)}.label-text,.s-label-text{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--gold-light);letter-spacing:4px;text-transform:uppercase}.eyebrow{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:var(--silver);letter-spacing:8px;text-transform:uppercase;margin-bottom:20px}.hero h1,.s-title{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,5vw,68px);font-weight:300;line-height:.95;letter-spacing:-1px;margin-bottom:16px;max-width:1050px}.hero h1 em,.s-title em{font-style:italic;color:var(--gold-light)}.hero h1 strong,.s-title strong{font-weight:600;color:var(--white)}.product-tag{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--gold);letter-spacing:3px;margin:18px 0 34px;text-transform:uppercase}.hero-sub{font-size:17px;color:var(--muted);max-width:760px;line-height:1.82;margin-bottom:46px;font-weight:300}.hero-sub strong{color:var(--white);font-weight:600}.actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.btn-gold,.btn-outline{display:inline-flex;align-items:center;justify-content:center;padding:15px 38px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;transition:.25s}.btn-gold{background:var(--gold);color:var(--black);border:1px solid var(--gold)}.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}.btn-outline{border:1px solid rgba(200,149,42,.42);color:var(--gold-light);background:transparent}.btn-outline:hover{border-color:var(--gold);background:rgba(200,149,42,.145)}.metrics{display:flex;gap:0;margin:0 0 52px;border:1px solid var(--border);width:fit-content;flex-wrap:wrap;background:rgba(8,8,8,.72)}.metric{padding:20px 34px;border-right:1px solid var(--border);display:flex;flex-direction:column;gap:6px;min-width:140px}.metric:last-child{border-right:none}.metric-n{font-family:'Cormorant Garamond',serif;font-size:43px;font-weight:300;color:var(--gold-light);line-height:1}.metric-l{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);letter-spacing:2px;text-transform:uppercase}.firm-band{background:var(--dark2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:28px 64px;display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap}.firm-band-name{font-family:'Cormorant Garamond',serif;font-size:14px;letter-spacing:5px;color:var(--gold-light);text-transform:uppercase}.firm-band-desc{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted2);letter-spacing:2px;text-transform:uppercase;margin-top:6px}.firm-products{display:flex;gap:2px;flex-wrap:wrap}.firm-product{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1.5px;padding:6px 14px;border:1px solid rgba(200,149,42,.16);color:rgba(200,149,42,.58);text-transform:uppercase}.firm-product.active{border-color:var(--gold);color:var(--gold-light);background:rgba(200,149,42,.145)}.ticker{overflow:hidden;border-bottom:1px solid var(--border2);padding:12px 0;background:var(--dark3)}.ticker-inner{display:inline-flex;gap:48px;animation:ticker 42s linear infinite;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:2px;color:rgba(255,255,255,.22);white-space:nowrap}.ticker-inner span{color:rgba(200,149,42,.68)}@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}.s-pad{padding:96px 64px}.dark-band{background:var(--dark2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}.split{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}.s-label{margin-bottom:20px}.s-title{font-size:clamp(40px,6vw,80px);margin-bottom:24px}.s-sub{color:var(--muted);font-size:16px;max-width:720px;line-height:1.82;font-weight:300}.terminal{background:#050505;border:1px solid rgba(200,149,42,.25);padding:28px;position:relative}.terminal:before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}.t-bar{display:flex;gap:8px;margin-bottom:20px;align-items:center}.t-dot{width:9px;height:9px;border-radius:50%}.t-dot:nth-child(1){background:#ff5f57}.t-dot:nth-child(2){background:#febc2e}.t-dot:nth-child(3){background:#28c840}.t-bar-title{margin-left:8px;font-family:'JetBrains Mono',monospace;font-size:10px;color:rgba(255,255,255,.22);letter-spacing:2px}.t-line{font-family:'JetBrains Mono',monospace;font-size:11.5px;line-height:1.74;margin-bottom:2px}.t-gray{color:rgba(255,255,255,.22)}.t-gold{color:var(--gold-light)}.t-silver{color:var(--silver)}.t-green{color:#4ade80}.t-white{color:var(--white)}.card-grid{max-width:var(--max);margin:56px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border)}.card-grid.four{grid-template-columns:repeat(4,1fr)}.card-grid.three{grid-template-columns:repeat(3,1fr)}.card-grid.two{grid-template-columns:repeat(2,1fr)}.pro-card{background:var(--dark);padding:34px 28px;min-height:220px;transition:.25s;position:relative;overflow:hidden}.pro-card:after{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:.25s}.pro-card:hover{background:#0c0c0c}.pro-card:hover:after{transform:scaleX(1)}.card-n{font-family:'JetBrains Mono',monospace;font-size:9px;color:rgba(200,149,42,.38);letter-spacing:2px;margin-bottom:18px;text-transform:uppercase}.card-icon{font-size:24px;margin-bottom:14px}.card-title{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;letter-spacing:.4px;margin-bottom:7px;color:var(--white)}.card-sub{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--gold-light);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px}.card-desc{font-size:13.5px;color:var(--muted);line-height:1.68;font-weight:300;margin-bottom:16px}.card-link{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--gold-light);letter-spacing:1.5px;text-transform:uppercase;border-top:1px solid var(--border2);padding-top:14px;display:inline-block}.quote-section{background:var(--dark2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:80px 64px;text-align:center}.quote-mark{font-family:'Cormorant Garamond',serif;font-size:120px;color:rgba(200,149,42,.08);line-height:.5;margin-bottom:20px;font-style:italic}.quote-text{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,34px);font-weight:300;font-style:italic;max-width:920px;margin:0 auto 28px;line-height:1.45;color:var(--silver-light)}.quote-text strong{color:var(--gold-light);font-style:normal}.quote-attr{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted2);letter-spacing:3px;text-transform:uppercase}.cta-section{padding:112px 64px;text-align:center;overflow:hidden}.cta-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(48px,8vw,96px);font-weight:300;line-height:.95;margin-bottom:28px}.cta-section h2 em{font-style:italic;color:var(--gold-light)}.cta-section p{color:var(--muted);font-size:17px;margin:0 auto 44px;max-width:760px;line-height:1.78;font-weight:300}.cta-note{margin-top:20px;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted2);letter-spacing:2px;text-transform:uppercase}footer{border-top:1px solid var(--border);padding:36px 64px;display:flex;justify-content:space-between;align-items:center;gap:18px;background:var(--dark)}.footer-brand{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:4px;line-height:1}.footer-brand .ea{color:var(--gold)}.footer-brand .sep{color:rgba(200,149,42,.5)}.footer-brand .ia{background:linear-gradient(155deg,#545C6B 0%,#A8B0BF 25%,#D8DCE8 48%,#E4E8F4 55%,#9EA6B5 75%,#545C6B 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.footer-right{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted2);letter-spacing:2px;text-align:right;text-transform:uppercase}.pole-header{max-width:var(--max);margin:0 auto 0;}.pole-title{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,4vw,54px);font-weight:300;line-height:1;letter-spacing:-0.5px;margin-bottom:12px}.pole-title em{font-style:italic;color:var(--gold-light)}.pole-sub{font-size:15px;color:var(--muted);max-width:680px;line-height:1.78;font-weight:300;margin-bottom:0}.pole-count{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--gold);letter-spacing:3px;text-transform:uppercase;margin-bottom:18px}.flow-line{display:flex;align-items:center;gap:0;flex-wrap:wrap;margin:40px auto 0;max-width:var(--max);border:1px solid var(--border);background:rgba(8,8,8,.72)}.flow-step{flex:1;padding:20px 24px;border-right:1px solid var(--border);min-width:140px}.flow-step:last-child{border-right:none}.flow-step-n{font-family:'JetBrains Mono',monospace;font-size:9px;color:rgba(200,149,42,.38);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}.flow-step-label{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--white);margin-bottom:4px}.flow-step-desc{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted2);letter-spacing:1.5px;text-transform:uppercase}.flow-step-agent{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--gold-light);letter-spacing:1px;margin-top:8px}.beta-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(242,190,97,.06);border:1px solid rgba(242,190,97,.22);padding:8px 18px;margin-bottom:28px}.beta-badge-label{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--warn);letter-spacing:2.5px;text-transform:uppercase}.beta-badge-text{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted2);letter-spacing:1.5px;text-transform:uppercase}@media(max-width:1100px){.card-grid,.card-grid.four,.card-grid.three{grid-template-columns:repeat(2,1fr)}.card-grid.two{grid-template-columns:1fr}.split{grid-template-columns:1fr}.nav-links{display:none}.metrics{width:100%}.metric{flex:1 1 50%;border-bottom:1px solid var(--border)}.flow-line{flex-direction:column}.flow-step{border-right:none;border-bottom:1px solid var(--border);width:100%}.flow-step:last-child{border-bottom:none}}@media(max-width:720px){body nav{padding:10px 10px!important;gap:8px!important;align-items:center!important}body nav .nav-logo-text{font-size:16px!important;letter-spacing:2px!important;line-height:1!important}body nav .nav-tagline{display:none!important}body nav .nav-cta{padding:5px 7px!important;font-size:7px!important;letter-spacing:.55px!important;line-height:1!important;max-width:58px!important;width:auto!important;min-width:0!important;overflow:hidden!important;text-align:center!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important}body nav .nav-cta .msp-desktop-label{display:none!important}body nav .nav-cta .msp-mobile-label{display:inline!important}.hero,.s-pad,.firm-band,.quote-section,.cta-section,footer{padding-left:24px;padding-right:24px}.hero{padding-top:74px;min-height:auto}.hero h1{font-size:52px}.card-grid,.card-grid.four,.card-grid.three,.card-grid.two{grid-template-columns:1fr}.firm-band{flex-direction:column;align-items:flex-start}.metrics{display:grid;width:100%;grid-template-columns:1fr}.metric{border-right:none}.actions{align-items:stretch}.btn-gold,.btn-outline{width:100%;padding-left:22px;padding-right:22px}.footer-right{text-align:left}footer{flex-direction:column;align-items:flex-start}}@media(max-width:380px){body nav .nav-cta{max-width:52px!important;padding:5px 6px!important;font-size:6.5px!important;letter-spacing:.45px!important}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-brand" href="index.html">
+    <div class="nav-logo-text"><span class="ea">EA</span><span class="sep"> | </span><span class="ia">IA</span></div>
+    <div class="nav-tagline">Intelligence artificielle opérationnelle</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="pages/factory.html">Factory</a></li>
+    <li><a href="pages/armees-eaia.html">Armées</a></li>
+    <li><a href="https://eriqallain-afk.github.io/MSP_OS_ENG_LAUNCH_SITE/index.html">MSP</a></li>
+    <li><a href="pages/agence-marketing-ia.html">Marketing IA</a></li>
+    <li><a href="pages/msp-demos.html">En Action</a></li>
+    <li><a href="pages/eaia-apercu-besoin-client.html">Cadrage</a></li>
+  </ul>
+  <a class="nav-cta" href="mailto:info@ea-ia.ca?subject=D%C3%A9mo%20ERP%20Intelligence%20IA"><span class="msp-desktop-label">Démo — 30 min</span><span class="msp-mobile-label">Démo</span></a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="orb"></div><div class="orb-glow"></div>
+
+  <div class="label"><div class="label-line"></div><div class="label-text">Produit · ERP et Manufacturier · Implantation · Soumissions</div></div>
+
+  <div class="beta-badge">
+    <span class="beta-badge-label">Accès limité</span>
+    <span class="beta-badge-text">Déploiement en cours · Disponibilité sur demande</span>
+  </div>
+
+  <div class="eyebrow">Implantation · Audit · Déploiement · Soumissions</div>
+  <h1>Intelligence IA pour<br><em>l'ERP industriel</em><br><strong>et le manufacturier.</strong></h1>
+  <div class="product-tag">ERP + MANUFACTURIER · 14 AGENTS · 2 PÔLES · IMPLANTATION &amp; SOUMISSIONS</div>
+
+  <p class="hero-sub"><strong>Une plateforme de 14 agents IA spécialisés</strong> couvrant l'implantation complète d'un ERP dans un environnement manufacturier : audit réseau et postes, déploiement à grande échelle, lecture automatisée des plans de construction et production de soumissions. Chaque livrable est préparé par l'IA et validé par votre équipe avant tout envoi ou exécution.</p>
+
+  <div class="metrics">
+    <div class="metric"><div class="metric-n">14</div><div class="metric-l">Agents spécialisés</div></div>
+    <div class="metric"><div class="metric-n">2</div><div class="metric-l">Pôles métier</div></div>
+    <div class="metric"><div class="metric-n">4</div><div class="metric-l">Playbooks</div></div>
+    <div class="metric"><div class="metric-n">28</div><div class="metric-l">Intents couverts</div></div>
+  </div>
+
+  <div class="actions">
+    <a class="btn-gold" href="#infrastructure">Pôle Infrastructure</a>
+    <a class="btn-outline" href="#soumissions">Pôle Soumissions</a>
+  </div>
+</section>
+
+<!-- FIRM BAND -->
+<div class="firm-band">
+  <div>
+    <div class="firm-band-name">EA | IA — ERP et Manufacturier</div>
+    <div class="firm-band-desc">Implantation ERP · Audit infrastructure · Déploiement poste · Soumissions de construction</div>
+  </div>
+  <div class="firm-products">
+    <span class="firm-product active">Audit réseau</span>
+    <span class="firm-product active">Déploiement</span>
+    <span class="firm-product active">Plans</span>
+    <span class="firm-product active">Soumissions</span>
+    <span class="firm-product active">Commandes</span>
+    <span class="firm-product">Automates</span>
+  </div>
+</div>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-inner">
+    <span>ERP</span> · IMPLANTATION · <span>AUDIT RÉSEAU</span> · VLAN · PARE-FEU · POSTES · ANTIVIRUS · CONNECTIVITÉ · <span>SOUMISSIONS</span> · PLANS DE CONSTRUCTION · OUVERTURES · PORTES · FENÊTRES · DÉPLOIEMENT · RECETTE · <span>AUTOMATES</span> · COMMANDES · TRAÇABILITÉ · VALIDATION · <span>ERP</span> · IMPLANTATION · <span>AUDIT RÉSEAU</span> · VLAN · PARE-FEU · POSTES · ANTIVIRUS · CONNECTIVITÉ · <span>SOUMISSIONS</span> · PLANS DE CONSTRUCTION · OUVERTURES · PORTES · FENÊTRES · DÉPLOIEMENT · RECETTE · <span>AUTOMATES</span> · COMMANDES · TRAÇABILITÉ · VALIDATION ·
+  </div>
+</div>
+
+<!-- SPLIT — L'IA à chaque étape -->
+<section class="s-pad dark-band">
+  <div class="split">
+    <div>
+      <div class="s-label"><div class="s-label-line"></div><div class="s-label-text">Architecture · 2 pôles · 4 agents OPS</div></div>
+      <h2 class="s-title">L'IA<br><em>à chaque</em><br><strong>étape.</strong></h2>
+      <p class="s-sub">La plateforme repose sur une couche OPS (RouterIA, DossierIA, QAMaster, SyncFactory) qui orchestre deux pôles métier indépendants. <strong>Pôle Infrastructure :</strong> préparer et valider l'implantation en usine — postes, accès, réseau, flux vers les automates. <strong>Pôle Soumissions :</strong> lire un plan de construction, produire la soumission et transmettre la commande à l'usine après confirmation.</p>
+      <div style="margin-top:28px;display:flex;flex-direction:column;gap:14px;">
+        <div style="display:flex;align-items:center;gap:14px;padding:14px 18px;border:1px solid var(--border2);background:rgba(200,149,42,.04)">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--gold);letter-spacing:2px;text-transform:uppercase;white-space:nowrap">Gate humain</div>
+          <div style="font-size:13px;color:var(--muted);font-weight:300">L'IA prépare — l'humain valide, exécute et signe. Aucun envoi client ni commande usine sans confirmation explicite.</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;padding:14px 18px;border:1px solid var(--border2);background:rgba(200,149,42,.04)">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--gold);letter-spacing:2px;text-transform:uppercase;white-space:nowrap">Lecture seule</div>
+          <div style="font-size:13px;color:var(--muted);font-weight:300">Les agents d'audit collectent en lecture seule. Aucune modification réseau, poste ou dossier sans gate validé.</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px;padding:14px 18px;border:1px solid var(--border2);background:rgba(200,149,42,.04)">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--gold);letter-spacing:2px;text-transform:uppercase;white-space:nowrap">Traçabilité</div>
+          <div style="font-size:13px;color:var(--muted);font-weight:300">Chaque run est archivé par DossierIA : un dossier par usine, une fiche par soumission, audit complet de chaque décision.</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="terminal">
+        <div class="t-bar">
+          <div class="t-dot"></div><div class="t-dot"></div><div class="t-dot"></div>
+          <div class="t-bar-title">MECI-OPS-RouterIA — dispatch</div>
+        </div>
+        <div class="t-line t-gray">$ meci-ops-router --context usine --intent audit_implantation</div>
+        <div class="t-line t-gold">&gt; MECI-OPS-RouterIA — dispatch v1.0</div>
+        <div class="t-line t-silver">  contexte : usine · pôle : infrastructure</div>
+        <div class="t-line t-silver">  intention : implantation_usine_audit</div>
+        <div class="t-line t-gray">  ─────────────────────────────────────</div>
+        <div class="t-line t-green">  → MECI-LiaisonMaster   (dossier prérequis TI)</div>
+        <div class="t-line t-green">  → MECI-EndpointAuditor (postes + antivirus)</div>
+        <div class="t-line t-green">  → MECI-NetworkAuditor  (VLAN + pare-feu)</div>
+        <div class="t-line t-green">  → MECI-AccessAuditor   (droits + comptes)</div>
+        <div class="t-line t-green">  → MECI-ReportMaster    (rapport de préparation)</div>
+        <div class="t-line t-gray">  ─────────────────────────────────────</div>
+        <div class="t-line t-silver">  COUCHE OPS :</div>
+        <div class="t-line t-green">  RouterIA    ✓ actif · DossierIA  ✓ actif</div>
+        <div class="t-line t-green">  QAMaster    ✓ actif · SyncFactory ✓ actif</div>
+        <div class="t-line t-gray">  ─────────────────────────────────────</div>
+        <div class="t-line" style="color:var(--warn)">  gate humain requis avant écriture client</div>
+        <div class="t-line t-gold">  STATUT : en attente validation EA <span class="cursor"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PÔLE INFRASTRUCTURE -->
+<section class="s-pad" id="infrastructure">
+  <div class="pole-header">
+    <div class="s-label"><div class="s-label-line"></div><div class="s-label-text">Pôle 1 · Infrastructure · 7 agents</div></div>
+    <div class="pole-count">01 · INFRASTRUCTURE</div>
+    <h2 class="pole-title">Préparer l'usine.<br><em>Poste par poste.</em><br><strong>Réseau par réseau.</strong></h2>
+    <p class="pole-sub">Avant d'activer l'ERP, sept agents auditent et préparent chaque couche de l'environnement : prérequis TI, postes, droits d'accès, réseau VLAN, flux vers les automates, déploiement à grande échelle et rapport de recette.</p>
+  </div>
+
+  <div class="card-grid" style="margin-top:48px">
+    <div class="pro-card">
+      <div class="card-n">01 · INFRASTRUCTURE</div>
+      <div class="card-title">LiaisonMaster</div>
+      <div class="card-sub">Communication TI · Prérequis · Demandes de changement</div>
+      <div class="card-desc">Prépare le contenu technique destiné aux équipes TI des usines et des distributeurs : dossier de prérequis, demandes de changement, demandes d'approbation de script et comptes rendus. Chaque document est rédigé par l'IA et soumis à validation avant envoi.</div>
+      <div class="card-link">Dossier prérequis → Validation EA</div>
+    </div>
+
+    <div class="pro-card">
+      <div class="card-n">02 · INFRASTRUCTURE</div>
+      <div class="card-title">EndpointAuditor</div>
+      <div class="card-sub">Postes · Antivirus · Exclusions · Pare-feu local</div>
+      <div class="card-desc">Audite les postes en lecture seule : performance, présence d'un seul antivirus actif, exclusions de l'application ERP, pare-feu local, mises à jour et terminaux clients légers. Produit une liste d'écarts priorisés par niveau de risque.</div>
+      <div class="card-link">Lecture seule · Rapport d'écarts</div>
+    </div>
+
+    <div class="pro-card">
+      <div class="card-n">03 · INFRASTRUCTURE</div>
+      <div class="card-title">AccessAuditor</div>
+      <div class="card-sub">Droits · Comptes génériques · Moindre privilège</div>
+      <div class="card-desc">Audite les droits d'accès aux serveurs, au dossier de l'application et aux répertoires partagés. Détecte les comptes génériques ou partagés, vérifie le principe du moindre privilège — pour les usines comme pour les distributeurs.</div>
+      <div class="card-link">Lecture seule · Conformité accès</div>
+    </div>
+
+    <div class="pro-card">
+      <div class="card-n">04 · INFRASTRUCTURE</div>
+      <div class="card-title">NetworkAuditor</div>
+      <div class="card-sub">VLAN · Pare-feu · Flux ERP ↔ Automates</div>
+      <div class="card-desc">Analyse la segmentation réseau (VLAN), les règles de pare-feu intersecteurs et la communication entre l'ERP et les automates de production. Audite également la sécurité du canal courriel de soumissions : authentification du domaine et filtrage.</div>
+      <div class="card-link">Segmentation · Flux validés</div>
+    </div>
+
+    <div class="pro-card">
+      <div class="card-n">05 · INFRASTRUCTURE</div>
+      <div class="card-title">FlowTester</div>
+      <div class="card-sub">Tests de bout en bout · Latence · Intégrité</div>
+      <div class="card-desc">Teste le flux complet : réception des soumissions par courriel, traitement ERP, envoi vers les automates. Mesure la latence, le taux d'échec et l'intégrité des données. Détecte les doublons et valide la reprise après coupure.</div>
+      <div class="card-link">Test intégration · Rapport de flux</div>
+    </div>
+
+    <div class="pro-card">
+      <div class="card-n">06 · INFRASTRUCTURE</div>
+      <div class="card-title">DeployMaster</div>
+      <div class="card-sub">Scripts · Vagues de déploiement · Plan de retour</div>
+      <div class="card-desc">Prépare le déploiement par script à grande échelle des postes d'une usine : plan de vagues (pilote → masse), scripts idempotents et journalisés, critères d'arrêt et plan de retour arrière. Chaque script est soumis à approbation avant exécution.</div>
+      <div class="card-link">Script approuvé · Déploiement vagues</div>
+    </div>
+
+    <div class="pro-card">
+      <div class="card-n">07 · INFRASTRUCTURE</div>
+      <div class="card-title">ReportMaster</div>
+      <div class="card-sub">Rapport de préparation · PV de recette · Écarts</div>
+      <div class="card-desc">Consolide les audits, les tests et les bilans de déploiement en un rapport de préparation complet. Produit une liste d'écarts priorisés et un brouillon de procès-verbal de recette prêt à signer par les parties.</div>
+      <div class="card-link">Rapport consolidé · PV recette</div>
+    </div>
+  </div>
+</section>
+
+<!-- PÔLE SOUMISSIONS -->
+<section class="s-pad dark-band" id="soumissions">
+  <div class="split">
+    <div>
+      <div class="s-label"><div class="s-label-line"></div><div class="s-label-text">Pôle 2 · Soumissions · 3 agents</div></div>
+      <div class="pole-count">02 · SOUMISSIONS</div>
+      <h2 class="s-title"><em>Du plan</em><br><strong>à la commande.</strong></h2>
+      <p class="s-sub">Le pôle soumissions couvre le cycle complet : lecture d'un plan de construction (PDF, CAO ou image), extraction des ouvertures avec référence, dimensions et quantités, production automatisée de la soumission et transmission de la commande à l'usine après confirmation du vendeur.</p>
+
+      <div class="flow-line" style="margin-top:32px;max-width:100%;flex-direction:column;gap:0">
+        <div class="flow-step">
+          <div class="flow-step-n">Étape 01</div>
+          <div class="flow-step-label">Lecture du plan</div>
+          <div class="flow-step-desc">PDF · CAO · Image · Courriel</div>
+          <div class="flow-step-agent">→ MECI-PlanReader</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-step-n">Étape 02</div>
+          <div class="flow-step-label">Production soumission</div>
+          <div class="flow-step-desc">Catalogue ERP · Règles de prix · Validation vendeur</div>
+          <div class="flow-step-agent">→ MECI-QuoteMaster</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-step-n">Étape 03</div>
+          <div class="flow-step-label">Commande usine</div>
+          <div class="flow-step-desc">Après confirmation explicite · Dossier complet</div>
+          <div class="flow-step-agent">→ MECI-OrderMaster</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="terminal" style="margin-bottom:16px">
+        <div class="t-bar">
+          <div class="t-dot"></div><div class="t-dot"></div><div class="t-dot"></div>
+          <div class="t-bar-title">MECI-PlanReader — analyse plan PDF</div>
+        </div>
+        <div class="t-line t-gray">$ meci-plan-reader --source plan-002.pdf --conf 0.85</div>
+        <div class="t-line t-gold">&gt; MECI-PlanReader — extraction en cours</div>
+        <div class="t-line t-silver">  source : plan-construction-002.pdf</div>
+        <div class="t-line t-silver">  pages  : 18 · format : PDF architectural</div>
+        <div class="t-line t-gray">  ──────────────────────────────────────</div>
+        <div class="t-line t-white">  Ouvertures détectées (24) :</div>
+        <div class="t-line t-green">  D-01  Porte ext.    2100×900mm   P.3  ✓ 97%</div>
+        <div class="t-line t-green">  F-07  Fenêtre coul. 1500×1200mm  P.5  ✓ 92%</div>
+        <div class="t-line t-green">  D-04  Porte int.    2000×800mm   P.11 ✓ 98%</div>
+        <div class="t-line t-green">  F-12  Fenêtre fix.  600×800mm    P.14 ✓ 89%</div>
+        <div class="t-line t-gray">  [... 20 autres ouvertures]</div>
+        <div class="t-line t-gray">  ──────────────────────────────────────</div>
+        <div class="t-line t-gold">  → MECI-QuoteMaster : liste validée <span class="cursor"></span></div>
+      </div>
+
+      <div class="terminal">
+        <div class="t-bar">
+          <div class="t-dot"></div><div class="t-dot"></div><div class="t-dot"></div>
+          <div class="t-bar-title">MECI-OrderMaster — commande usine</div>
+        </div>
+        <div class="t-line t-gray">$ meci-order-master --soumission S-2024-087 --mode envoi</div>
+        <div class="t-line t-gold">&gt; MECI-OrderMaster — contrôle prérequis</div>
+        <div class="t-line t-green">  soumission S-2024-087    ✓ approuvée vendeur</div>
+        <div class="t-line t-green">  confirmation entrepreneur ✓ reçue (courriel)</div>
+        <div class="t-line t-green">  dossier de commande      ✓ complet (27 lignes)</div>
+        <div class="t-line t-gray">  ──────────────────────────────────────</div>
+        <div class="t-line" style="color:var(--warn)">  COMMANDE NON TRANSMISE — gate obligatoire</div>
+        <div class="t-line t-silver">  En attente : ENVOYER CMD-087 (vendeur)</div>
+        <div class="t-line t-gold">  prêt à transmettre à l'usine <span class="cursor"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3 soumissions agents cards -->
+  <div class="card-grid three" style="margin-top:64px;max-width:var(--max);margin-left:auto;margin-right:auto">
+    <div class="pro-card">
+      <div class="card-n">01 · SOUMISSIONS</div>
+      <div class="card-title">PlanReader</div>
+      <div class="card-sub">Lecture · Extraction · Niveaux de confiance</div>
+      <div class="card-desc">Analyse un plan de construction (PDF, CAO, image ou courriel entrant), repère les portes et fenêtres, extrait le repère, les dimensions, les quantités et les notes avec la page source et un niveau de confiance pour chaque ouverture.</div>
+      <div class="card-link">Extraction structurée · Validation</div>
+    </div>
+    <div class="pro-card">
+      <div class="card-n">02 · SOUMISSIONS</div>
+      <div class="card-title">QuoteMaster</div>
+      <div class="card-sub">Soumission · Catalogue · Règles de prix ERP</div>
+      <div class="card-desc">Construit la soumission de l'entrepreneur à partir de la liste d'ouvertures validée par PlanReader. Applique le catalogue et les règles de prix de l'ERP fournis. Chaque soumission est soumise au vendeur avant tout envoi.</div>
+      <div class="card-link">Soumission ERP · Gate vendeur</div>
+    </div>
+    <div class="pro-card">
+      <div class="card-n">03 · SOUMISSIONS</div>
+      <div class="card-title">OrderMaster</div>
+      <div class="card-sub">Commande usine · Dossier complet · Confirmation</div>
+      <div class="card-desc">Transforme une soumission approuvée et acceptée par l'entrepreneur en commande à l'usine. Contrôle les prérequis, constitue le dossier de commande complet. La transmission à l'usine n'a lieu qu'après la commande explicite <strong>ENVOYER CMD-&lt;n°&gt;</strong> du vendeur.</div>
+      <div class="card-link">Commande après confirmation</div>
+    </div>
+  </div>
+</section>
+
+<!-- COUCHE OPS -->
+<section class="s-pad">
+  <div class="pole-header">
+    <div class="s-label"><div class="s-label-line"></div><div class="s-label-text">Couche OPS · 4 agents · Infrastructure IA</div></div>
+    <div class="pole-count">OPS · INFRASTRUCTURE DE LA PLATEFORME</div>
+    <h2 class="pole-title">La plateforme qui<br><em>orchestre tout.</em></h2>
+    <p class="pole-sub" style="margin-bottom:0">Quatre agents OPS forment le squelette de la plateforme MECI : routing de chaque intention vers le bon agent, archivage de chaque run, assurance qualité et synchronisation continue avec la Factory.</p>
+  </div>
+
+  <div class="card-grid four" style="margin-top:48px">
+    <div class="pro-card">
+      <div class="card-n">OPS · 01</div>
+      <div class="card-title">RouterIA</div>
+      <div class="card-sub">Point d'entrée unique · Dispatch</div>
+      <div class="card-desc">Reçoit chaque requête, détecte l'intention et le contexte (usine ou distributeur, infrastructure ou soumissions) et route vers le bon agent ou playbook via le MASTER_DISPATCH_INDEX.</div>
+    </div>
+    <div class="pro-card">
+      <div class="card-n">OPS · 02</div>
+      <div class="card-title">DossierIA</div>
+      <div class="card-sub">Archivage · Traçabilité · Dossiers par usine</div>
+      <div class="card-desc">Archive chaque run MECI : un dossier par usine avec les distributeurs rattachés, une fiche de traçabilité par soumission et commande (plan source, extraction, validations, envoi).</div>
+    </div>
+    <div class="pro-card">
+      <div class="card-n">OPS · 03</div>
+      <div class="card-title">QAMaster</div>
+      <div class="card-sub">Qualité · Incidents · Patterns récurrents</div>
+      <div class="card-desc">Surveille la qualité de la plateforme MECI : analyse les incidents, détecte les patterns récurrents, propose des corrections et prépare les bilans de qualité soumis à validation EA.</div>
+    </div>
+    <div class="pro-card">
+      <div class="card-n">OPS · 04</div>
+      <div class="card-title">SyncFactory</div>
+      <div class="card-sub">Synchronisation · Rapport · Factory</div>
+      <div class="card-desc">Analyse les changements de la plateforme MECI, génère un rapport de synchronisation et, après validation EA, produit un digest vers la Factory pour maintenir la cohérence de tout l'écosystème.</div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<div class="quote-section">
+  <div class="quote-mark">"</div>
+  <p class="quote-text">L'IA prépare — <strong>l'humain valide</strong>, exécute et signe.</p>
+  <div class="quote-attr">Principe fondateur · Plateforme MECI · EA | IA</div>
+</div>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="orb" style="left:-10%;right:auto;top:-30%"></div>
+  <h2>Votre ERP,<br><em>guidé par l'IA.</em></h2>
+  <p>MECI couvre l'audit réseau, le déploiement poste par poste, la lecture automatisée des plans de construction et la production de soumissions. Chaque étape préparée par l'IA, validée et signée par votre équipe. Aucune exécution sans gate humain.</p>
+  <div class="actions" style="justify-content:center">
+    <a class="btn-gold" href="mailto:info@ea-ia.ca?subject=D%C3%A9mo%20ERP%20Intelligence%20IA">Demander une démonstration</a>
+    <a class="btn-outline" href="index.html">Retour à l'accueil</a>
+  </div>
+  <div class="cta-note" style="margin-top:28px">Accès sur demande · Disponibilité limitée · Implantation accompagnée</div>
+</section>
+
+<footer>
+  <div class="footer-brand"><span class="ea">EA</span><span class="sep"> | </span><span class="ia">IA</span></div>
+  <div class="footer-right">ERP &amp; Manufacturier · Intelligence IA opérationnelle<br>info@ea-ia.ca · ea-ia.ca</div>
+</footer>
+
+<style>.cursor{display:inline-block;width:7px;height:12px;background:var(--gold);animation:blink 1.2s infinite;vertical-align:middle}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}</style>
+</body>
+</html>
