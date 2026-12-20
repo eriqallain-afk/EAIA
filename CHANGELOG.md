@@ -6,6 +6,18 @@ Format : [Version] — Date — Description
 
 ---
 
+## [Non publié] — 2026-12-20 · Nouveaux produits sur la page d'accueil
+
+### Ajouts
+- Portefeuille (`index.html`) : carte **PRODUIT 08 · MECI — ERP & Manufacturier IA** (lien vers `meci-preview.html`) et carte **PRODUIT 09 · CIPHER|IA — Escape game IA** (en conception, sans lien : aucune page produit publiée).
+- Mentions des nouveaux produits dans les métadonnées, le bandeau du héros, la bande portefeuille et le défilant.
+
+### Mises à jour
+- `meci-preview.html` : 14 → **15 agents** (pôle infrastructure 7 → 8) ; carte de l'expert des bases de données de l'ERP, présentée sans nom de produit tiers (anonymisation).
+- Compteurs resynchronisés sur les repos produits : IT 97 → **98 runbooks**, 40 → **46 scripts** ; TRAD 16 → **19 agents** ; Marketing IA : **14 agents + 1 OPS**.
+
+---
+
 ## [Non publié] — 2026-12-20 · Bannière stable au zoom du navigateur
 
 ### Corrections
