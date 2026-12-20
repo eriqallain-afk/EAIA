@@ -6,6 +6,15 @@ Format : [Version] — Date — Description
 
 ---
 
+## [Non publié] — 2026-12-20 · Bannière stable au zoom du navigateur
+
+### Corrections
+- Bannière de navigation : au zoom du navigateur (125 à 200 %) ou sur un écran portable, le slogan sous le logo chevauchait les liens et les liens passaient sur deux lignes (la bannière complète demande environ 1430 px de large).
+- Nouveau fichier commun `assets/eaia-nav.css` (source unique), chargé en dernier par les 16 pages qui portent cette bannière : le logo et le bouton ne rétrécissent plus, les liens restent sur une ligne, le slogan est retiré sous 1480 px, les liens sous 1180 px, bouton compact sous 680 px.
+- Vérifié de 390 à 2866 px de large (zoom simulé de 67 à 300 %) : aucun chevauchement ni retour à la ligne dans la bannière.
+
+---
+
 ## [Non publié] — 2026-10-31 · Page Services TI gérés (ébauche)
 
 ### Ajouts
