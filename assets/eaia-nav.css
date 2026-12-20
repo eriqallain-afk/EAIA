@@ -1,0 +1,32 @@
+/* EA|IA — bannière de navigation commune (source unique).
+   Chargé après les styles de chaque page.
+   Problème corrigé : au zoom du navigateur (125-200 %) ou sur un écran
+   portable, la bannière complète demande environ 1430 px ; sous cette
+   largeur, le logo et sa ligne de slogan chevauchaient les liens et les
+   liens passaient sur deux lignes.
+   Les déclarations sont en !important parce que plusieurs pages portent
+   un bloc d'en-tête uniformisé lui-même en !important ; ce fichier étant
+   chargé en dernier, il l'emporte. */
+
+nav .nav-brand,
+nav .nav-cta { flex-shrink: 0 !important; }
+
+nav .nav-links a { white-space: nowrap !important; }
+
+/* Largeur moyenne : on retire le slogan sous le logo et on resserre */
+@media (max-width: 1480px) {
+  nav { gap: 20px !important; }
+  nav .nav-links { gap: 22px !important; }
+  nav .nav-tagline { display: none !important; }
+}
+
+/* Largeur réduite : les liens ne tiennent plus, seul le logo et le bouton restent */
+@media (max-width: 1180px) {
+  nav .nav-links { display: none !important; }
+}
+
+/* Petit écran ou fort zoom : bouton compact */
+@media (max-width: 680px) {
+  nav { padding-left: 16px !important; padding-right: 16px !important; gap: 12px !important; }
+  nav .nav-cta { padding: 7px 12px !important; font-size: 9px !important; letter-spacing: 1px !important; }
+}
