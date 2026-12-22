@@ -286,6 +286,12 @@ h1 strong, .s-title strong { color: var(--white); font-weight: 600; }
 .btn-outline:hover { border-color: var(--gold); background: var(--gold-dim); transform: translateY(-2px); }
 
 /* TRUST BAND */
+.launch-offer { display: flex; align-items: center; justify-content: center; gap: 36px; padding: 32px 64px; background: var(--dark2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.launch-offer-n { font-family: 'Cormorant Garamond', serif; font-size: 60px; font-weight: 300; line-height: 1; color: var(--gold-light); white-space: nowrap; }
+.launch-offer-t { max-width: 620px; }
+.launch-offer-t strong { font-size: 18px; font-weight: 500; }
+.launch-offer-t p { margin-top: 6px; font-size: 15px; line-height: 1.7; color: var(--muted); }
+@media (max-width: 900px) { .launch-offer { flex-direction: column; text-align: center; gap: 18px; padding: 32px 24px; } }
 .trust-band {
   background:
     linear-gradient(rgba(8,8,8,0.88), rgba(8,8,8,0.92)),
@@ -551,6 +557,15 @@ footer { border-top: 1px solid var(--border); padding: 36px 64px; display: flex;
     </div>
   </div>
 </header>
+
+<aside class="launch-offer" aria-label="Rabais de lancement">
+  <div class="launch-offer-n">−10 %</div>
+  <div class="launch-offer-t">
+    <strong>Rabais de lancement sur tous les projets</strong>
+    <p>10 % de rabais sur le prix forfaitaire de votre projet, dans tous les secteurs. Pour les abonnements MSP Intelligence IT, l'offre est de 25 % le premier mois.</p>
+  </div>
+  <a href="#demo" class="btn-gold">Présenter mon projet</a>
+</aside>
 
 <section class="trust-band" id="confiance">
   <div class="trust-wrap">
