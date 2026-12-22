@@ -12,6 +12,9 @@ Format : [Version] — Date — Description
 - `index.html` : bandeau **Rabais de lancement — 15 %** sur le prix forfaitaire de tous les projets, sous le héros. L'offre MSP (25 % le premier mois d'abonnement) reste distincte et y est rappelée.
 - `meci-preview.html` : mention du même rabais dans l'appel à l'action.
 
+### Mises à jour
+- `img/assistant-ia-hero.webp` (1 769 → 113 Ko) et `img/assistant-ia-hero-tree.webp` (993 → 65 Ko) recompressées, mêmes dimensions : le contrôle `image-weight` repasse.
+
 ---
 
 ## [Non publié] — 2026-12-20 · Nouveaux produits sur la page d'accueil
