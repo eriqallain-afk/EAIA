@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KadrioAI — Du plan à la soumission de portes et fenêtres — EA|IA</title>
+<meta name="description" content="Un agent IA, en développement, qui relève les portes et fenêtres d'un plan de construction et prépare la soumission du distributeur. Le vendeur valide.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KadrioAI — Du plan à la soumission de portes et fenêtres">
+<meta property="og:description" content="Pour les distributeurs de portes et fenêtres : l'agent lit le plan, le vendeur valide. Produit en développement.">
+<meta property="og:image" content="og-image-1280x480.png">
+<meta property="og:locale" content="fr_CA">
+<link rel="icon" type="image/png" href="LOGO.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=JetBrains+Mono:wght@400;700&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--black:#000;--dark:#080808;--dark2:#0e0e0e;--dark3:#141414;--gold:#c8952a;--gold-light:#e4b84a;--silver:#b8bcc8;--silver-light:#d8dce8;--white:#fff;--muted:rgba(255,255,255,.54);--muted2:rgba(255,255,255,.25);--border:rgba(200,149,42,.2);--border2:rgba(255,255,255,.08);--ok:#79d28b;--warn:#f2be61;--max:1160px}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--black);color:var(--white);font-family:Outfit,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.65;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;background-image:linear-gradient(rgba(200,149,42,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(200,149,42,.04) 1px,transparent 1px);background-size:80px 80px;pointer-events:none;z-index:0}body:after{content:"";position:fixed;inset:0;background:radial-gradient(circle at 75% 18%,rgba(200,149,42,.09),transparent 32%),radial-gradient(circle at 12% 70%,rgba(200,149,42,.045),transparent 28%);pointer-events:none;z-index:0}a{color:inherit;text-decoration:none}nav,section,footer{position:relative;z-index:1}.wrap{width:min(calc(100% - 48px),var(--max));margin:0 auto}nav{display:flex;justify-content:space-between;align-items:center;gap:28px;padding:22px 64px;border-bottom:1px solid var(--border);background:rgba(0,0,0,.92);position:sticky;top:0;z-index:100;backdrop-filter:blur(24px)}.nav-brand{display:flex;flex-direction:column;gap:2px;min-width:0}.nav-logo-text{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:4px;line-height:1;white-space:nowrap}.nav-logo-text .ea{color:var(--gold)}.nav-logo-text .sep{color:rgba(200,149,42,.5);margin:0 2px}.nav-logo-text .ia{background:linear-gradient(155deg,#545C6B 0%,#A8B0BF 25%,#D8DCE8 48%,#E4E8F4 55%,#9EA6B5 75%,#545C6B 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.nav-tagline{font-family:'JetBrains Mono',monospace;font-size:7px;color:rgba(200,149,42,.55);letter-spacing:3px;text-transform:uppercase;white-space:nowrap}.nav-links{display:flex;gap:34px;list-style:none}.nav-links a{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase}.nav-links a:hover{color:var(--gold-light)}.nav-cta{border:1px solid var(--gold);color:var(--gold);padding:10px 28px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;white-space:nowrap;background:transparent}.nav-cta:hover{background:var(--gold);color:var(--black)}.nav-cta .msp-mobile-label{display:none}.hero{min-height:auto;display:flex;flex-direction:column;justify-content:flex-start;padding:64px 64px 56px;overflow:hidden;background:var(--black)}.orb{position:absolute;top:-22%;right:-8%;width:700px;height:700px;border-radius:50%;border:1px solid rgba(200,149,42,.08);pointer-events:none}.orb:before{content:"";position:absolute;inset:40px;border-radius:50%;border:1px solid rgba(200,149,42,.05)}.orb-glow{position:absolute;top:50%;right:3%;transform:translateY(-50%);width:520px;height:520px;background:radial-gradient(ellipse,rgba(200,149,42,.075) 0%,transparent 65%);pointer-events:none}.label,.s-label{display:flex;align-items:center;gap:16px;margin-bottom:34px}.label-line,.s-label-line{width:48px;height:1px;background:var(--gold)}.label-text,.s-label-text{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--gold-light);letter-spacing:4px;text-transform:uppercase}.eyebrow{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:300;color:var(--silver);letter-spacing:8px;text-transform:uppercase;margin-bottom:20px}.hero h1,.s-title{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,5vw,68px);font-weight:300;line-height:.95;letter-spacing:-1px;margin-bottom:16px;max-width:1050px}.hero h1 em,.s-title em{font-style:italic;color:var(--gold-light)}.hero h1 strong,.s-title strong{font-weight:600;color:var(--white)}.product-tag{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--gold);letter-spacing:3px;margin:18px 0 34px;text-transform:uppercase}.hero-sub{font-size:17px;color:var(--muted);max-width:760px;line-height:1.82;margin-bottom:46px;font-weight:300}.hero-sub strong{color:var(--white);font-weight:600}.actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.btn-gold,.btn-outline{display:inline-flex;align-items:center;justify-content:center;padding:15px 38px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;transition:.25s}.btn-gold{background:var(--gold);color:var(--black);border:1px solid var(--gold)}.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}.btn-outline{border:1px solid rgba(200,149,42,.42);color:var(--gold-light);background:transparent}.btn-outline:hover{border-color:var(--gold);background:rgba(200,149,42,.145)}.metrics{display:flex;gap:0;margin:0 0 52px;border:1px solid var(--border);width:fit-content;flex-wrap:wrap;background:rgba(8,8,8,.72)}.metric{padding:20px 34px;border-right:1px solid var(--border);display:flex;flex-direction:column;gap:6px;min-width:140px}.metric:last-child{border-right:none}.metric-n{font-family:'Cormorant Garamond',serif;font-size:43px;font-weight:300;color:var(--gold-light);line-height:1}.metric-l{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted);letter-spacing:2px;text-transform:uppercase}.firm-band{background:var(--dark2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:28px 64px;display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap}.firm-band-name{font-family:'Cormorant Garamond',serif;font-size:14px;letter-spacing:5px;color:var(--gold-light);text-transform:uppercase}.firm-band-desc{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted2);letter-spacing:2px;text-transform:uppercase;margin-top:6px}.firm-products{display:flex;gap:2px;flex-wrap:wrap}.firm-product{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:1.5px;padding:6px 14px;border:1px solid rgba(200,149,42,.16);color:rgba(200,149,42,.58);text-transform:uppercase}.firm-product.active{border-color:var(--gold);color:var(--gold-light);background:rgba(200,149,42,.145)}.ticker{overflow:hidden;border-bottom:1px solid var(--border2);padding:12px 0;background:var(--dark3)}.ticker-inner{display:inline-flex;gap:48px;animation:ticker 42s linear infinite;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:2px;color:rgba(255,255,255,.22);white-space:nowrap}.ticker-inner span{color:rgba(200,149,42,.68)}@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}.s-pad{padding:96px 64px}.dark-band{background:var(--dark2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}.split{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}.s-label{margin-bottom:20px}.s-title{font-size:clamp(40px,6vw,80px);margin-bottom:24px}.s-sub{color:var(--muted);font-size:16px;max-width:720px;line-height:1.82;font-weight:300}.terminal{background:#050505;border:1px solid rgba(200,149,42,.25);padding:28px;position:relative}.terminal:before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}.t-bar{display:flex;gap:8px;margin-bottom:20px;align-items:center}.t-dot{width:9px;height:9px;border-radius:50%}.t-dot:nth-child(1){background:#ff5f57}.t-dot:nth-child(2){background:#febc2e}.t-dot:nth-child(3){background:#28c840}.t-bar-title{margin-left:8px;font-family:'JetBrains Mono',monospace;font-size:10px;color:rgba(255,255,255,.22);letter-spacing:2px}.t-line{font-family:'JetBrains Mono',monospace;font-size:11.5px;line-height:1.74;margin-bottom:2px}.t-gray{color:rgba(255,255,255,.22)}.t-gold{color:var(--gold-light)}.t-silver{color:var(--silver)}.t-green{color:#4ade80}.t-white{color:var(--white)}.card-grid{max-width:var(--max);margin:56px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border)}.card-grid.four{grid-template-columns:repeat(4,1fr)}.card-grid.three{grid-template-columns:repeat(3,1fr)}.card-grid.two{grid-template-columns:repeat(2,1fr)}.pro-card{background:var(--dark);padding:34px 28px;min-height:220px;transition:.25s;position:relative;overflow:hidden}.pro-card:after{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:.25s}.pro-card:hover{background:#0c0c0c}.pro-card:hover:after{transform:scaleX(1)}.card-n{font-family:'JetBrains Mono',monospace;font-size:9px;color:rgba(200,149,42,.38);letter-spacing:2px;margin-bottom:18px;text-transform:uppercase}.card-icon{font-size:24px;margin-bottom:14px}.card-title{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;letter-spacing:.4px;margin-bottom:7px;color:var(--white)}.card-sub{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--gold-light);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px}.card-desc{font-size:13.5px;color:var(--muted);line-height:1.68;font-weight:300;margin-bottom:16px}.card-link{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--gold-light);letter-spacing:1.5px;text-transform:uppercase;border-top:1px solid var(--border2);padding-top:14px;display:inline-block}.quote-section{background:var(--dark2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:80px 64px;text-align:center}.quote-mark{font-family:'Cormorant Garamond',serif;font-size:120px;color:rgba(200,149,42,.08);line-height:.5;margin-bottom:20px;font-style:italic}.quote-text{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,34px);font-weight:300;font-style:italic;max-width:920px;margin:0 auto 28px;line-height:1.45;color:var(--silver-light)}.quote-text strong{color:var(--gold-light);font-style:normal}.quote-attr{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted2);letter-spacing:3px;text-transform:uppercase}.cta-section{padding:112px 64px;text-align:center;overflow:hidden}.cta-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(48px,8vw,96px);font-weight:300;line-height:.95;margin-bottom:28px}.cta-section h2 em{font-style:italic;color:var(--gold-light)}.cta-section p{color:var(--muted);font-size:17px;margin:0 auto 44px;max-width:760px;line-height:1.78;font-weight:300}.cta-note{margin-top:20px;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted2);letter-spacing:2px;text-transform:uppercase}footer{border-top:1px solid var(--border);padding:36px 64px;display:flex;justify-content:space-between;align-items:center;gap:18px;background:var(--dark)}.footer-brand{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:4px;line-height:1}.footer-brand .ea{color:var(--gold)}.footer-brand .sep{color:rgba(200,149,42,.5)}.footer-brand .ia{background:linear-gradient(155deg,#545C6B 0%,#A8B0BF 25%,#D8DCE8 48%,#E4E8F4 55%,#9EA6B5 75%,#545C6B 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.footer-right{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted2);letter-spacing:2px;text-align:right;text-transform:uppercase}.pole-header{max-width:var(--max);margin:0 auto 0;}.pole-title{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,4vw,54px);font-weight:300;line-height:1;letter-spacing:-0.5px;margin-bottom:12px}.pole-title em{font-style:italic;color:var(--gold-light)}.pole-sub{font-size:15px;color:var(--muted);max-width:680px;line-height:1.78;font-weight:300;margin-bottom:0}.pole-count{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--gold);letter-spacing:3px;text-transform:uppercase;margin-bottom:18px}.flow-line{display:flex;align-items:center;gap:0;flex-wrap:wrap;margin:40px auto 0;max-width:var(--max);border:1px solid var(--border);background:rgba(8,8,8,.72)}.flow-step{flex:1;padding:20px 24px;border-right:1px solid var(--border);min-width:140px}.flow-step:last-child{border-right:none}.flow-step-n{font-family:'JetBrains Mono',monospace;font-size:9px;color:rgba(200,149,42,.38);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}.flow-step-label{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--white);margin-bottom:4px}.flow-step-desc{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted2);letter-spacing:1.5px;text-transform:uppercase}.flow-step-agent{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--gold-light);letter-spacing:1px;margin-top:8px}.beta-badge{display:inline-block;background:rgba(242,190,97,.06);border:1px solid rgba(242,190,97,.22);padding:8px 18px;margin-bottom:28px;max-width:100%;line-height:1.6}.beta-badge-label{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--warn);letter-spacing:2.5px;text-transform:uppercase}.beta-badge-sep{color:rgba(242,190,97,.3);font-family:'JetBrains Mono',monospace;font-size:9px;margin:0 4px}.beta-badge-text{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--muted2);letter-spacing:1.5px;text-transform:uppercase}@media(max-width:1100px){.card-grid,.card-grid.four,.card-grid.three{grid-template-columns:repeat(2,1fr)}.card-grid.two{grid-template-columns:1fr}.split{grid-template-columns:1fr}.nav-links{display:none}.metrics{width:100%}.metric{flex:1 1 50%;border-bottom:1px solid var(--border)}.flow-line{flex-direction:column}.flow-step{border-right:none;border-bottom:1px solid var(--border);width:100%}.flow-step:last-child{border-bottom:none}}@media(max-width:720px){body nav{padding:10px 10px!important;gap:8px!important;align-items:center!important}body nav .nav-logo-text{font-size:16px!important;letter-spacing:2px!important;line-height:1!important}body nav .nav-tagline{display:none!important}body nav .nav-cta{padding:5px 7px!important;font-size:7px!important;letter-spacing:.55px!important;line-height:1!important;max-width:58px!important;width:auto!important;min-width:0!important;overflow:hidden!important;text-align:center!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important}body nav .nav-cta .msp-desktop-label{display:none!important}body nav .nav-cta .msp-mobile-label{display:inline!important}.hero,.s-pad,.firm-band,.quote-section,.cta-section,footer{padding-left:24px;padding-right:24px}.hero{padding-top:74px;min-height:auto}.hero h1{font-size:52px}.card-grid,.card-grid.four,.card-grid.three,.card-grid.two{grid-template-columns:1fr}.firm-band{flex-direction:column;align-items:flex-start}.metrics{display:grid;width:100%;grid-template-columns:1fr}.metric{border-right:none}.actions{align-items:stretch}.btn-gold,.btn-outline{width:100%;padding-left:22px;padding-right:22px}.footer-right{text-align:left}footer{flex-direction:column;align-items:flex-start}}@media(max-width:380px){body nav .nav-cta{max-width:52px!important;padding:5px 6px!important;font-size:6.5px!important;letter-spacing:.45px!important}}
+.state{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;padding:4px 10px;border:1px solid var(--border);color:var(--gold-light)}.state.next{border-color:rgba(242,190,97,.3);color:var(--warn)}.pro-card h3,.step h3{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;line-height:1.2;margin-bottom:12px}.pro-card p,.step p{font-size:15px;color:rgba(255,255,255,.68);line-height:1.65;font-weight:300}.pro-card .state{margin-bottom:18px}.steps{list-style:none;max-width:var(--max);margin:48px auto 0;border-top:1px solid var(--border)}.step{display:grid;grid-template-columns:150px 1fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--border)}.who{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--silver);padding-top:8px}.who.human{color:var(--gold-light)}.example{border:1px solid var(--border);background:#050505;padding:28px;overflow-x:auto}.example table{width:100%;border-collapse:collapse;font-size:14px;min-width:440px}.example caption{text-align:left;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--gold-light);padding-bottom:16px}.example th,.example td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--border2)}.example th{color:var(--silver);font-weight:400}.example .warn{color:var(--warn)}.example p{font-size:14px;color:rgba(255,255,255,.68);margin-top:18px}.s-pad .s-sub,.hero .hero-sub{color:rgba(255,255,255,.68)}.beta-badge-text,.footer-right{color:rgba(255,255,255,.6)}.hero.hero{min-height:min(38vw,780px);justify-content:center;padding-top:44px;padding-bottom:44px}.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 50%}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 0,rgba(0,0,0,.88) 34%,rgba(0,0,0,0) 60%)}.hero-text{position:relative;z-index:1;max-width:560px}.hero-text .label{margin-bottom:22px}.hero-text .hero-sub{color:rgba(255,255,255,.78);margin-bottom:26px}.hero-text .beta-badge{background:rgba(0,0,0,.6)}@media(max-width:900px){.hero.hero{padding-top:0;min-height:0}.hero-img{position:static;width:calc(100% + 128px);max-width:none;margin:0 -64px 24px;height:auto;aspect-ratio:4/3;max-height:420px;object-position:98% 50%}.hero:after{display:none}.hero-text{max-width:none}}@media(max-width:720px){.hero-img{width:calc(100% + 48px);margin:0 -24px 24px}.step{grid-template-columns:1fr;gap:4px}.example{padding:20px}.s-pad{padding-top:64px;padding-bottom:64px}}</style>
+<link rel="stylesheet" href="assets/eaia-nav.css">
+</head>
+<body>
+
+<nav class="eaia-global-nav" aria-label="Navigation principale">
+  <a href="index.html" class="nav-brand">
+    <div class="nav-logo-text"><span class="ea">EA</span><span class="sep"> | </span><span class="ia">IA</span></div>
+    <div class="nav-tagline">Intelligence artificielle opérationnelle</div>
+  </a>
+  <div class="nav-row">
+    <ul class="nav-links">
+      <li><a href="pages/factory.html">Factory</a></li>
+      <li><a href="index.html#armees">Armées</a></li>
+      <li><a href="https://eriqallain-afk.github.io/MSP_OS_ENG_LAUNCH_SITE/index.html">MSP</a></li>
+      <li><a href="pages/agence-marketing-ia.html">Marketing IA</a></li>
+      <li><a href="pages/assistant-ia-personnel.html">Assistant IA</a></li>
+      <li><a href="pages/eaia-apercu-besoin-client.html">Cadrage</a></li>
+      <li><a href="pages/services-ti-geres.html">Services TI</a></li>
+      <li><a href="kadrioai.html">KadrioAI</a></li>
+    </ul>
+    <a class="nav-cta" href="mailto:info@ea-ia.ca?subject=Agent%20de%20lecture%20de%20plans">Démo — 30 min</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <img class="hero-img" src="img/kadrioai-hero.webp" width="2032" height="774" alt="" fetchpriority="high">
+  <div class="hero-text">
+  <div class="label"><div class="label-line"></div><div class="label-text">Pour les distributeurs de portes et fenêtres</div></div>
+  <div class="eyebrow" style="text-transform:none">KadrioAI</div>
+  <h1>Du plan<br><em>à la soumission.</em></h1>
+  <p class="hero-sub" style="margin-top:28px"><strong>KadrioAI est un agent IA qui lit un plan de construction, relève les portes et fenêtres et fait valider le relevé par votre vendeur.</strong> La soumission se prépare ensuite à partir de cette liste.</p>
+  <div class="beta-badge"><span class="beta-badge-label">En développement</span> <span class="beta-badge-sep">·</span> <span class="beta-badge-text">Lecture et contrôles en prototype · Chiffrage et fichiers en construction</span></div>
+  <div class="actions">
+    <a class="btn-gold" href="mailto:info@ea-ia.ca?subject=Agent%20de%20lecture%20de%20plans">Nous écrire</a>
+    <a class="btn-outline" href="#parcours">Voir le parcours</a>
+  </div>
+  </div>
+</section>
+
+<section class="s-pad dark-band" id="parcours">
+  <div class="pole-header">
+    <div class="s-label"><div class="s-label-line"></div><div class="s-label-text">Le parcours prévu</div></div>
+    <h2 class="pole-title">L’agent prépare.<br><em>Le vendeur décide.</em></h2>
+    <p class="pole-sub">Deux validations humaines encadrent chaque dossier : la liste des ouvertures, puis la soumission.</p>
+  </div>
+  <ol class="steps">
+    <li class="step"><div class="who human">Le vendeur</div><div><h3>Il dépose le plan</h3><p>Un plan de construction, avec les notes de l’entrepreneur s’il y en a.</p></div></li>
+    <li class="step"><div class="who">L’agent</div><div><h3>Il relève les portes et fenêtres</h3><p>Repère, type, dimensions, quantité, page du plan et niveau de confiance pour chaque ouverture.</p></div></li>
+    <li class="step"><div class="who">L’agent</div><div><h3>Il signale ce qui ne concorde pas</h3><p>Les contradictions sont listées. Seules les questions restées sans réponse sont posées au vendeur.</p></div></li>
+    <li class="step"><div class="who human">Le vendeur</div><div><h3>Il corrige et valide la liste</h3><p>Aucune soumission n’est préparée à partir d’une liste non validée.</p></div></li>
+    <li class="step"><div class="who">L’agent</div><div><h3>Il applique vos prix</h3><p>Les prix viennent de ce que vous fournissez. Un prix absent est signalé, jamais inventé.</p></div></li>
+    <li class="step"><div class="who human">Le vendeur</div><div><h3>Il approuve et envoie</h3><p>Il télécharge la soumission et l’envoie lui-même à son client.</p></div></li>
+  </ol>
+</section>
+
+<section class="s-pad">
+  <div class="split">
+    <div>
+      <div class="s-label"><div class="s-label-line"></div><div class="s-label-text">Le relevé</div></div>
+      <h2 class="pole-title">Une liste que<br><em>vous pouvez vérifier.</em></h2>
+      <p class="s-sub">Le vendeur voit d’où vient chaque ligne et ce qui reste à confirmer. Il n’a pas à refaire tout le relevé pour vérifier un doute.</p>
+    </div>
+    <div class="example" tabindex="0" role="region" aria-label="Exemple de relevé">
+      <table>
+        <caption>Exemple fictif de relevé</caption>
+        <thead><tr><th scope="col">Repère</th><th scope="col">Type</th><th scope="col">Dimensions</th><th scope="col">Page</th><th scope="col">État</th></tr></thead>
+        <tbody>
+          <tr><td>P-01</td><td>Porte extérieure</td><td>900 × 2100 mm</td><td>3</td><td>À valider</td></tr>
+          <tr><td>F-07</td><td>Fenêtre coulissante</td><td>1500 × 1200 mm</td><td>5</td><td>À valider</td></tr>
+          <tr><td>F-12</td><td>Fenêtre fixe</td><td class="warn">À mesurer</td><td>8</td><td class="warn">Cote illisible</td></tr>
+        </tbody>
+      </table>
+      <p>Question au vendeur : la hauteur de F-12 n’est pas lisible à la page 8. L’avez-vous dans un autre document ?</p>
+    </div>
+  </div>
+</section>
+
+<section class="s-pad dark-band">
+  <div class="pole-header">
+    <div class="s-label"><div class="s-label-line"></div><div class="s-label-text">Les contrôles</div></div>
+    <h2 class="pole-title">Les erreurs se voient<br><em>avant l’envoi.</em></h2>
+  </div>
+  <div class="card-grid two">
+    <div class="pro-card"><span class="state">Prototype</span><h3>Source de chaque valeur</h3><p>Chaque dimension renvoie à la page du plan ou au document d’où elle vient.</p></div>
+    <div class="pro-card"><span class="state">Prototype</span><h3>Doublons</h3><p>Une ouverture qui apparaît sur plusieurs pages est repérée pour ne pas être comptée deux fois.</p></div>
+    <div class="pro-card"><span class="state">Prototype</span><h3>Hauteurs et sens d’ouverture</h3><p>Une fenêtre qui ne s’aligne pas avec ses voisines, ou qui ouvre autrement, est signalée au vendeur.</p></div>
+    <div class="pro-card"><span class="state">Prototype</span><h3>Mention « À mesurer »</h3><p>Une dimension incertaine est marquée « À mesurer ». Elle n’est pas devinée.</p></div>
+  </div>
+</section>
+
+<section class="s-pad">
+  <div class="pole-header">
+    <div class="s-label"><div class="s-label-line"></div><div class="s-label-text">La suite</div></div>
+    <h2 class="pole-title">Le prix et les fichiers<br><em>sont en construction.</em></h2>
+    <p class="pole-sub">Ces fonctions ne sont pas encore offertes. Tous les fichiers viendront de la même soumission approuvée, avec les mêmes montants.</p>
+  </div>
+  <div class="card-grid two">
+    <div class="pro-card"><span class="state next">En construction</span><h3>Chiffrage</h3><p>Vos grilles de prix par largeur et hauteur, vos options, votre marge et les taxes.</p></div>
+    <div class="pro-card"><span class="state next">En construction</span><h3>PDF</h3><p>La soumission pour l’entrepreneur, à l’image de votre entreprise.</p></div>
+    <div class="pro-card"><span class="state next">En construction</span><h3>Excel et Google Sheets</h3><p>Le fichier de travail du vendeur : ouvertures, prix, sources et points à confirmer.</p></div>
+    <div class="pro-card"><span class="state next">En construction</span><h3>JSON</h3><p>Un fichier d’échange pour un autre logiciel.</p></div>
+  </div>
+</section>
+
+<section class="s-pad dark-band" id="composition">
+  <div class="pole-header">
+    <div class="s-label"><div class="s-label-line"></div><div class="s-label-text">Ce que comprend KadrioAI</div></div>
+    <h2 class="pole-title">Un agent principal,<br><em>une équipe derrière lui.</em></h2>
+    <p class="pole-sub">Chaque agent vient avec toutes ses compétences.</p>
+  </div>
+  <div class="card-grid three">
+    <div class="pro-card"><span class="state">Produit principal</span><h3>Lecture de plan et validation</h3><p>Relevé des portes et fenêtres, contrôles, questions au vendeur et validation de la liste.</p></div>
+    <div class="pro-card"><span class="state">Inclus</span><h3>Agents d’opération</h3><p>Ils dirigent chaque demande vers le bon agent, archivent les dossiers et suivent la qualité et les changements.</p></div>
+    <div class="pro-card"><span class="state">En option</span><h3>Autres agents</h3><p>Ils s’ajoutent selon vos besoins, par exemple pour préparer la soumission ou la commande. Le chiffrage est en construction.</p></div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <h2>Vous vendez des<br><em>portes et fenêtres ?</em></h2>
+  <p>Dites-nous comment vous préparez vos soumissions aujourd’hui. Vos besoins guideront la première version.</p>
+  <div class="actions" style="justify-content:center">
+    <a class="btn-gold" href="mailto:info@ea-ia.ca?subject=Agent%20de%20lecture%20de%20plans">Nous écrire</a>
+    <a class="btn-outline" href="index.html">Retour à l’accueil</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-brand"><span class="ea">EA</span><span class="sep"> | </span><span class="ia">IA</span></div>
+  <div class="footer-right">KadrioAI · Du plan à la soumission<br>info@ea-ia.ca · ea-ia.ca</div>
+</footer>
+</body>
+</html>
