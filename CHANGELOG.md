@@ -6,6 +6,19 @@ Format : [Version] — Date — Description
 
 ---
 
+## [Non publié] — 2026-12-24 · Page du produit KadrioAI
+
+### Ajouts
+- `kadrioai.html` : page de KadrioAI, l’agent « du plan à la soumission » pour les distributeurs de portes et fenêtres. Les fonctions en prototype et celles en construction y sont distinguées. Composition du produit : agent principal, agents d’opération inclus, autres agents en option.
+
+### Mises à jour
+- `meci-preview.html` : remplacée par une redirection vers `kadrioai.html`.
+- `index.html` : carte du produit 08, métadonnées, bande portefeuille et défilant.
+- Menu de toutes les pages : « ERP IA » devient « KadrioAI ».
+- KadrioAI a son propre site, `https://kadrioai.ea-ia.ca` (dépôt `PRODUCT__KADRIOAI`) : le menu et la carte y mènent ; `kadrioai.html` et `meci-preview.html` y redirigent.
+
+---
+
 ## [Non publié] — 2026-12-22 · Rabais de lancement sur tous les projets
 
 ### Ajouts
